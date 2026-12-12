@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="images/poqum-owl.png" alt="Poqum Wallet owl mark" width="180">
-</p>
-
 <h1 align="center">Poqum Wallet</h1>
 
 <p align="center"><strong>A Bitcoin wallet built around post-quantum vaults.</strong></p>
